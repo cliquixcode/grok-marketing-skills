@@ -1,0 +1,222 @@
+{
+  "schema": 1,
+  "repository": "cliquixcode/grok-marketing-skills",
+  "skills": [
+    {
+      "name": "anti-slop-carrossel",
+      "description": "Remove padrões de texto genérico de IA (\"slop\") de carrosséis de Instagram e copy em PT-BR, reescrevendo com voz humana, específica e escaneável.",
+      "version": "1.0.0",
+      "category": "conteudo",
+      "priority": "alta",
+      "tags": [
+        "carrossel",
+        "instagram",
+        "revisao",
+        "copy",
+        "anti-slop",
+        "texto-de-ia",
+        "humanizar"
+      ],
+      "compatible": [
+        "grok",
+        "grok-bot"
+      ],
+      "path": "skills/anti-slop-carrossel/SKILL.md",
+      "files": [
+        "examples/antes-depois.md",
+        "references/padroes-de-slop.md",
+        "references/regras-de-carrossel.md"
+      ]
+    },
+    {
+      "name": "copy-master-blaster",
+      "description": "Copy de resposta direta no estilo dos grandes mestres (Caples, Halbert, Makepeace) — headlines, leads, bullets, oferta e CTA orientados a conversão.",
+      "version": "1.0.0",
+      "category": "copywriting",
+      "priority": "alta",
+      "tags": [
+        "resposta-direta",
+        "headline",
+        "vsl",
+        "carta-de-vendas",
+        "bullets"
+      ],
+      "compatible": [
+        "grok",
+        "grok-bot"
+      ],
+      "path": "skills/copy-master-blaster/SKILL.md",
+      "files": [
+        "references/fascinations.md",
+        "references/frameworks.md"
+      ]
+    },
+    {
+      "name": "copy-senior-funil",
+      "description": "Copy sênior para o funil completo — anúncio, página de vendas, checkout, order bump, upsell e página de obrigado — com congruência de mensagem entre etapas.",
+      "version": "1.0.0",
+      "category": "copywriting",
+      "priority": "alta",
+      "tags": [
+        "funil",
+        "pagina-de-vendas",
+        "checkout",
+        "order-bump",
+        "upsell",
+        "anuncio"
+      ],
+      "compatible": [
+        "grok",
+        "grok-bot"
+      ],
+      "path": "skills/copy-senior-funil/SKILL.md",
+      "files": [
+        "references/checkout-e-order-bump.md",
+        "references/estrutura-pagina-de-vendas.md"
+      ]
+    },
+    {
+      "name": "empilhamento-gancho-anuncios",
+      "description": "Roteiros de anúncio em vídeo com empilhamento de gancho (visual + texto na tela + fala nos primeiros 3 segundos) para aumentar hook rate e hold rate, com matriz de testes.",
+      "version": "1.0.0",
+      "category": "anuncios",
+      "priority": "alta",
+      "tags": [
+        "anuncio",
+        "video",
+        "hook-rate",
+        "ugc",
+        "meta-ads",
+        "tiktok-ads",
+        "testes"
+      ],
+      "compatible": [
+        "grok",
+        "grok-bot"
+      ],
+      "path": "skills/empilhamento-gancho-anuncios/SKILL.md",
+      "files": [
+        "references/metricas-e-testes.md",
+        "references/tipos-de-gancho.md"
+      ]
+    },
+    {
+      "name": "roteiro-persuasivo-5",
+      "description": "Roteiro curto de vídeo em 5 etapas (Gancho → Identificação → Virada → Prova → CTA) para Reels, TikTok e Shorts, com tempo, fala, visual e texto na tela.",
+      "version": "1.0.0",
+      "category": "video",
+      "priority": "alta",
+      "tags": [
+        "roteiro",
+        "reels",
+        "tiktok",
+        "shorts",
+        "video-curto",
+        "persuasao"
+      ],
+      "compatible": [
+        "grok",
+        "grok-bot"
+      ],
+      "path": "skills/roteiro-persuasivo-5/SKILL.md",
+      "files": [
+        "examples/exemplo-30s.md"
+      ]
+    },
+    {
+      "name": "viral-content-modeler",
+      "description": "Modelagem forense de posts virais — disseca formato, gancho, estrutura, ritmo e gatilho de compartilhamento e remodela o esqueleto para outro nicho sem copiar.",
+      "version": "1.0.0",
+      "category": "conteudo",
+      "priority": "alta",
+      "tags": [
+        "viral",
+        "modelagem",
+        "engenharia-reversa",
+        "reels",
+        "carrossel",
+        "x",
+        "tiktok"
+      ],
+      "compatible": [
+        "grok",
+        "grok-bot"
+      ],
+      "path": "skills/viral-content-modeler/SKILL.md",
+      "files": [
+        "references/ficha-forense.md",
+        "references/gatilhos-de-compartilhamento.md"
+      ]
+    },
+    {
+      "name": "avatar-authority-scene-engine",
+      "description": "Gera cenas de vídeo para avatar de autoridade (apresentador real ou gerado por IA) — cenário, enquadramento, figurino, luz, fala e prompt de geração — com consistência visual entre cenas.",
+      "version": "1.0.0",
+      "category": "video",
+      "priority": "media",
+      "tags": [
+        "avatar",
+        "autoridade",
+        "cena",
+        "prompt-de-video",
+        "grok-imagine",
+        "consistencia"
+      ],
+      "compatible": [
+        "grok",
+        "grok-bot"
+      ],
+      "path": "skills/avatar-authority-scene-engine/SKILL.md",
+      "files": [
+        "references/biblia-do-avatar.md"
+      ]
+    },
+    {
+      "name": "saude-receita-hook-flow",
+      "description": "Roteiros em fluxo de cenas para vídeos de saúde e receitas (gancho → receita → passo a passo → benefício responsável → CTA), prontos para gravar ou gerar por IA, com guarda-corpos de compliance.",
+      "version": "1.0.0",
+      "category": "video",
+      "priority": "media",
+      "tags": [
+        "saude",
+        "receita",
+        "nutricao",
+        "roteiro",
+        "flow",
+        "compliance"
+      ],
+      "compatible": [
+        "grok",
+        "grok-bot"
+      ],
+      "path": "skills/saude-receita-hook-flow/SKILL.md",
+      "files": [
+        "references/compliance-saude.md",
+        "references/ganchos-saude-receita.md"
+      ]
+    },
+    {
+      "name": "vo-luiza-video-director",
+      "description": "Direção de vídeo da personagem Vó Luiza — bíblia da personagem, roteiro, shot list e prompts de cena com continuidade, para séries de vídeos curtos de receitas, conselhos e histórias.",
+      "version": "1.0.0",
+      "category": "video",
+      "priority": "media",
+      "tags": [
+        "personagem",
+        "vo-luiza",
+        "direcao",
+        "serie",
+        "prompt-de-video",
+        "continuidade"
+      ],
+      "compatible": [
+        "grok",
+        "grok-bot"
+      ],
+      "path": "skills/vo-luiza-video-director/SKILL.md",
+      "files": [
+        "references/biblia-vo-luiza.md"
+      ]
+    }
+  ]
+}
