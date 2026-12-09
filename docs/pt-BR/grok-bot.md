@@ -74,9 +74,9 @@ texto = run_skill(skill["name"], mensagem_do_usuario)
 | `/ganchos` | `empilhamento-gancho-anuncios` | `ad-hook-stacking` |
 | `/roteiro` | `roteiro-persuasivo-5` | `persuasive-script-5` |
 | `/viral` | `viral-content-modeler` | `viral-content-modeler` |
-| `/avatar` | `avatar-authority-scene-engine` | `avatar-authority-scene-engine` |
-| `/receita` | `saude-receita-hook-flow` | `health-recipe-hook-flow` |
-| `/voluiza` | `vo-luiza-video-director` | `vo-luiza-video-director` |
+| `/ugc` | `roteiros-ugc` | `ugc-ad-scripts` |
+| `/briefing` | `briefing-criador-ugc` | `ugc-creator-brief` |
+| `/sequencia` | `sequencias-email-whatsapp` | `email-whatsapp-sequences` |
 
 Mensagens sem comando passam pelo `route()`. Guarde o histórico por usuário (`messages`) para permitir ajustes ("deixa o gancho 3 mais curto") e limite o tamanho do histórico para controlar custo.
 

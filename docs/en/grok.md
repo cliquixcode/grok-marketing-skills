@@ -30,8 +30,8 @@ If you always use the same skill, paste its `SKILL.md` into Grok's custom instru
 | Carousel from scratch | `viral-content-modeler` → `anti-slop-carousel` |
 | Video ad | `copy-master-blaster` (big idea) → `ad-hook-stacking` |
 | Full funnel | `copy-master-blaster` → `senior-funnel-copy` |
-| Expert video | `persuasive-script-5` → `avatar-authority-scene-engine` |
-| Vó Luiza episode | `health-recipe-hook-flow` (recipe + compliance) → `vo-luiza-video-director` |
+| UGC campaign | `ugc-ad-scripts` (scripts) → `ugc-creator-brief` (creator brief) |
+| Lead to sale | `senior-funnel-copy` → `email-whatsapp-sequences` |
 
 Paste the first skill's output as the second skill's briefing.
 
@@ -39,4 +39,4 @@ Paste the first skill's output as the second skill's briefing.
 
 - The more complete the skill's **Inputs** table, the better the result.
 - End with "apply the quality checklist and fix anything that fails".
-- Prompts produced by the video skills can be used directly in Grok Imagine.
+- Attach the `ugc-ad-scripts` output to the `ugc-creator-brief` before sending it to creators.

@@ -36,7 +36,7 @@ grok-marketing-skills/
 | `description` | string | One sentence, ≤ 300 chars: what it does and when to use it |
 | `version` | semver | `MAJOR.MINOR.PATCH` |
 | `language` | enum | `pt-BR` or `en`, equals the parent folder |
-| `category` | string | e.g. `copywriting`, `content`, `ads`, `video` |
+| `category` | string | e.g. `copywriting`, `content`, `ads`, `ugc`, `video` |
 | `priority` | enum | `alta/media/baixa` (pt-BR) or `high/medium/low` (en) |
 | `tags` | list | `[a, b, c]` — also used by Grok Bot routing |
 | `compatible` | list | `[grok, grok-bot, grok-build]` |

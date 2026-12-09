@@ -36,7 +36,7 @@ grok-marketing-skills/
 | `description` | string | 1 frase, até 300 caracteres: o que faz e quando usar |
 | `version` | semver | `MAJOR.MINOR.PATCH` |
 | `language` | enum | `pt-BR` ou `en`, igual à pasta-mãe |
-| `category` | string | ex.: `copywriting`, `conteudo`, `anuncios`, `video` |
+| `category` | string | ex.: `copywriting`, `conteudo`, `anuncios`, `ugc`, `video` |
 | `priority` | enum | `alta/media/baixa` (pt-BR) ou `high/medium/low` (en) |
 | `tags` | lista | `[a, b, c]` — também usadas no roteamento do Grok Bot |
 | `compatible` | lista | `[grok, grok-bot, grok-build]` |

@@ -5,7 +5,7 @@
 <h1 align="center">Grok Marketing Skills</h1>
 
 <p align="center">
-  <b>Direct Response • Carrossel • Hooks • Viral • Funnel</b><br>
+  <b>Direct Response • Carrossel • Hooks • UGC • Viral • Funnel</b><br>
   Skills de marketing de nível profissional para <b>Grok</b>, <b>Grok Build</b> e <b>Grok Bot</b> — em português e inglês.
 </p>
 
@@ -25,7 +25,7 @@
 
 ## Visão geral
 
-Uma biblioteca de **skills**: conjuntos de instruções padronizados e testáveis que transformam o Grok em especialista para cada entrega de marketing — copy de resposta direta, funil completo, anúncios em vídeo, roteiros curtos, carrosséis, modelagem de virais e vídeos com personagem.
+Uma biblioteca de **skills**: conjuntos de instruções padronizados e testáveis que transformam o Grok em especialista para cada entrega de marketing — copy de resposta direta, funil completo, anúncios em vídeo, UGC, roteiros curtos, carrosséis, modelagem de virais e automação de e-mail/WhatsApp.
 
 Cada skill define **quando usar, entradas, processo, formato de saída, regras e checklist de qualidade**, para que o resultado seja consistente e protegido contra dados inventados e alegações fora das regras.
 
@@ -90,9 +90,9 @@ Cole uma `SKILL.md` na conversa e, em seguida, o seu briefing — veja [`docs/pt
 | [`empilhamento-gancho-anuncios`](skills/pt-BR/empilhamento-gancho-anuncios/SKILL.md) | [`ad-hook-stacking`](skills/en/ad-hook-stacking/SKILL.md) | Ganchos empilhados (visual + texto + fala) com matriz de testes | Alta |
 | [`roteiro-persuasivo-5`](skills/pt-BR/roteiro-persuasivo-5/SKILL.md) | [`persuasive-script-5`](skills/en/persuasive-script-5/SKILL.md) | Roteiro curto em 5 etapas: Gancho → Identificação → Virada → Prova → CTA | Alta |
 | [`viral-content-modeler`](skills/pt-BR/viral-content-modeler/SKILL.md) | [`viral-content-modeler`](skills/en/viral-content-modeler/SKILL.md) | Modelagem forense de virais: extrai o esqueleto e remodela sem copiar | Alta |
-| [`avatar-authority-scene-engine`](skills/pt-BR/avatar-authority-scene-engine/SKILL.md) | [`avatar-authority-scene-engine`](skills/en/avatar-authority-scene-engine/SKILL.md) | Cenas de avatar de autoridade com bíblia visual e prompts consistentes | Média |
-| [`saude-receita-hook-flow`](skills/pt-BR/saude-receita-hook-flow/SKILL.md) | [`health-recipe-hook-flow`](skills/en/health-recipe-hook-flow/SKILL.md) | Fluxo de cenas para vídeos de saúde e receitas, com compliance | Média |
-| [`vo-luiza-video-director`](skills/pt-BR/vo-luiza-video-director/SKILL.md) | [`vo-luiza-video-director`](skills/en/vo-luiza-video-director/SKILL.md) | Direção da série Vó Luiza: bíblia, roteiro, prompts de cena | Média |
+| [`roteiros-ugc`](skills/pt-BR/roteiros-ugc/SKILL.md) | [`ugc-ad-scripts`](skills/en/ugc-ad-scripts/SKILL.md) | Roteiros de UGC (depoimento, unboxing, problema-solução, rotina) com tópicos de fala e shot list | Alta |
+| [`briefing-criador-ugc`](skills/pt-BR/briefing-criador-ugc/SKILL.md) | [`ugc-creator-brief`](skills/en/ugc-creator-brief/SKILL.md) | Briefing do criador: entregáveis, especificações, prazos, direitos de uso, aprovação | Média |
+| [`sequencias-email-whatsapp`](skills/pt-BR/sequencias-email-whatsapp/SKILL.md) | [`email-whatsapp-sequences`](skills/en/email-whatsapp-sequences/SKILL.md) | Sequências de boas-vindas, lançamento, carrinho abandonado, pós-compra e reativação | Média |
 
 ## Fluxos recomendados
 
@@ -101,8 +101,8 @@ Cole uma `SKILL.md` na conversa e, em seguida, o seu briefing — veja [`docs/pt
 | Carrossel do zero | `viral-content-modeler` → `anti-slop-carrossel` |
 | Anúncio em vídeo | `copy-master-blaster` → `empilhamento-gancho-anuncios` |
 | Funil completo | `copy-master-blaster` → `copy-senior-funil` |
-| Vídeo com especialista | `roteiro-persuasivo-5` → `avatar-authority-scene-engine` |
-| Episódio da Vó Luiza | `saude-receita-hook-flow` → `vo-luiza-video-director` |
+| Campanha de UGC | `roteiros-ugc` → `briefing-criador-ugc` |
+| Do lead à venda | `copy-senior-funil` → `sequencias-email-whatsapp` |
 
 ## Estrutura
 

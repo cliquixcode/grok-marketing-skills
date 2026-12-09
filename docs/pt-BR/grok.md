@@ -30,8 +30,8 @@ Se você usa sempre a mesma skill, cole a `SKILL.md` nas instruções personaliz
 | Carrossel do zero | `viral-content-modeler` → `anti-slop-carrossel` |
 | Vídeo de anúncio | `copy-master-blaster` (big idea) → `empilhamento-gancho-anuncios` |
 | Funil completo | `copy-master-blaster` → `copy-senior-funil` |
-| Vídeo com especialista | `roteiro-persuasivo-5` → `avatar-authority-scene-engine` |
-| Episódio da Vó Luiza | `saude-receita-hook-flow` (receita + compliance) → `vo-luiza-video-director` |
+| Campanha de UGC | `roteiros-ugc` (roteiros) → `briefing-criador-ugc` (briefing do criador) |
+| Do lead à venda | `copy-senior-funil` → `sequencias-email-whatsapp` |
 
 Cole a saída da primeira skill como briefing da segunda.
 
@@ -39,4 +39,4 @@ Cole a saída da primeira skill como briefing da segunda.
 
 - Quanto mais completo o quadro **Entradas** da skill, melhor o resultado.
 - Termine pedindo "aplique o checklist de qualidade e corrija o que falhar".
-- Os prompts gerados pelas skills de vídeo podem ser usados diretamente no Grok Imagine.
+- Anexe a saída de `roteiros-ugc` ao `briefing-criador-ugc` antes de enviar aos criadores.

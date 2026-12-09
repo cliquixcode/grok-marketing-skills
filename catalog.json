@@ -148,6 +148,36 @@
       ]
     },
     {
+      "id": "pt-BR/roteiros-ugc",
+      "name": "roteiros-ugc",
+      "language": "pt-BR",
+      "description": "Roteiros de UGC (conteúdo gerado por criador) para anúncios e orgânico — depoimento, unboxing, problema-solução, rotina, comparação — com fala natural, shot list e variações de gancho.",
+      "version": "1.0.0",
+      "category": "ugc",
+      "priority": "alta",
+      "tags": [
+        "ugc",
+        "roteiro",
+        "criador",
+        "anuncio",
+        "depoimento",
+        "unboxing",
+        "tiktok",
+        "reels"
+      ],
+      "compatible": [
+        "grok",
+        "grok-bot",
+        "grok-build"
+      ],
+      "translation": "ugc-ad-scripts",
+      "path": "skills/pt-BR/roteiros-ugc/SKILL.md",
+      "files": [
+        "references/autenticidade-e-compliance.md",
+        "references/formatos-ugc.md"
+      ]
+    },
+    {
       "id": "pt-BR/viral-content-modeler",
       "name": "viral-content-modeler",
       "language": "pt-BR",
@@ -177,85 +207,61 @@
       ]
     },
     {
-      "id": "pt-BR/avatar-authority-scene-engine",
-      "name": "avatar-authority-scene-engine",
+      "id": "pt-BR/briefing-criador-ugc",
+      "name": "briefing-criador-ugc",
       "language": "pt-BR",
-      "description": "Gera cenas de vídeo para avatar de autoridade (apresentador real ou gerado por IA) — cenário, enquadramento, figurino, luz, fala e prompt de geração — com consistência visual entre cenas.",
+      "description": "Briefing completo para criadores de UGC — objetivo, mensagens-chave, entregáveis, especificações técnicas, prazos, direitos de uso, do's and don'ts e critérios de aprovação.",
       "version": "1.0.0",
-      "category": "video",
+      "category": "ugc",
       "priority": "media",
       "tags": [
-        "avatar",
-        "autoridade",
-        "cena",
-        "prompt-de-video",
-        "grok-imagine",
-        "consistencia"
+        "ugc",
+        "briefing",
+        "criador",
+        "influenciador",
+        "direitos-de-uso",
+        "entregaveis",
+        "whitelisting"
       ],
       "compatible": [
         "grok",
         "grok-bot",
         "grok-build"
       ],
-      "translation": "avatar-authority-scene-engine",
-      "path": "skills/pt-BR/avatar-authority-scene-engine/SKILL.md",
+      "translation": "ugc-creator-brief",
+      "path": "skills/pt-BR/briefing-criador-ugc/SKILL.md",
       "files": [
-        "references/biblia-do-avatar.md"
+        "references/direitos-de-uso.md",
+        "references/especificacoes-tecnicas.md"
       ]
     },
     {
-      "id": "pt-BR/saude-receita-hook-flow",
-      "name": "saude-receita-hook-flow",
+      "id": "pt-BR/sequencias-email-whatsapp",
+      "name": "sequencias-email-whatsapp",
       "language": "pt-BR",
-      "description": "Roteiros em fluxo de cenas para vídeos de saúde e receitas (gancho → receita → passo a passo → benefício responsável → CTA), prontos para gravar ou gerar por IA, com guarda-corpos de compliance.",
+      "description": "Sequências automáticas de e-mail e WhatsApp — boas-vindas, lançamento, carrinho abandonado, pós-compra e reativação — com cronograma, gatilhos, mensagens e métricas.",
       "version": "1.0.0",
-      "category": "video",
+      "category": "copywriting",
       "priority": "media",
       "tags": [
-        "saude",
-        "receita",
-        "nutricao",
-        "roteiro",
-        "flow",
-        "compliance"
+        "email",
+        "whatsapp",
+        "sequencia",
+        "automacao",
+        "carrinho-abandonado",
+        "lancamento",
+        "pos-venda"
       ],
       "compatible": [
         "grok",
         "grok-bot",
         "grok-build"
       ],
-      "translation": "health-recipe-hook-flow",
-      "path": "skills/pt-BR/saude-receita-hook-flow/SKILL.md",
+      "translation": "email-whatsapp-sequences",
+      "path": "skills/pt-BR/sequencias-email-whatsapp/SKILL.md",
       "files": [
-        "references/compliance-saude.md",
-        "references/ganchos-saude-receita.md"
-      ]
-    },
-    {
-      "id": "pt-BR/vo-luiza-video-director",
-      "name": "vo-luiza-video-director",
-      "language": "pt-BR",
-      "description": "Direção de vídeo da personagem Vó Luiza — bíblia da personagem, roteiro, shot list e prompts de cena com continuidade, para séries de vídeos curtos de receitas, conselhos e histórias.",
-      "version": "1.0.0",
-      "category": "video",
-      "priority": "media",
-      "tags": [
-        "personagem",
-        "vo-luiza",
-        "direcao",
-        "serie",
-        "prompt-de-video",
-        "continuidade"
-      ],
-      "compatible": [
-        "grok",
-        "grok-bot",
-        "grok-build"
-      ],
-      "translation": "vo-luiza-video-director",
-      "path": "skills/pt-BR/vo-luiza-video-director/SKILL.md",
-      "files": [
-        "references/biblia-vo-luiza.md"
+        "references/boas-praticas-whatsapp.md",
+        "references/tipos-de-sequencia.md"
       ]
     },
     {
@@ -401,6 +407,36 @@
       ]
     },
     {
+      "id": "en/ugc-ad-scripts",
+      "name": "ugc-ad-scripts",
+      "language": "en",
+      "description": "UGC (user-generated content) scripts for ads and organic — testimonial, unboxing, problem-solution, routine, comparison — with natural talking points, shot list and hook variations.",
+      "version": "1.0.0",
+      "category": "ugc",
+      "priority": "high",
+      "tags": [
+        "ugc",
+        "script",
+        "creator",
+        "ads",
+        "testimonial",
+        "unboxing",
+        "tiktok",
+        "reels"
+      ],
+      "compatible": [
+        "grok",
+        "grok-bot",
+        "grok-build"
+      ],
+      "translation": "roteiros-ugc",
+      "path": "skills/en/ugc-ad-scripts/SKILL.md",
+      "files": [
+        "references/authenticity-and-compliance.md",
+        "references/ugc-formats.md"
+      ]
+    },
+    {
       "id": "en/viral-content-modeler",
       "name": "viral-content-modeler",
       "language": "en",
@@ -430,85 +466,61 @@
       ]
     },
     {
-      "id": "en/avatar-authority-scene-engine",
-      "name": "avatar-authority-scene-engine",
+      "id": "en/email-whatsapp-sequences",
+      "name": "email-whatsapp-sequences",
       "language": "en",
-      "description": "Builds video scenes for an authority avatar (real presenter or AI-generated) — set, framing, wardrobe, lighting, lines and generation prompt — with visual consistency across scenes.",
+      "description": "Automated email and WhatsApp sequences — welcome, launch, abandoned cart, post-purchase and win-back — with timeline, triggers, messages and metrics.",
       "version": "1.0.0",
-      "category": "video",
+      "category": "copywriting",
       "priority": "medium",
       "tags": [
-        "avatar",
-        "authority",
-        "scenes",
-        "video-prompt",
-        "grok-imagine",
-        "consistency"
+        "email",
+        "whatsapp",
+        "sequence",
+        "automation",
+        "abandoned-cart",
+        "launch",
+        "post-purchase"
       ],
       "compatible": [
         "grok",
         "grok-bot",
         "grok-build"
       ],
-      "translation": "avatar-authority-scene-engine",
-      "path": "skills/en/avatar-authority-scene-engine/SKILL.md",
+      "translation": "sequencias-email-whatsapp",
+      "path": "skills/en/email-whatsapp-sequences/SKILL.md",
       "files": [
-        "references/avatar-bible.md"
+        "references/sequence-types.md",
+        "references/whatsapp-best-practices.md"
       ]
     },
     {
-      "id": "en/health-recipe-hook-flow",
-      "name": "health-recipe-hook-flow",
+      "id": "en/ugc-creator-brief",
+      "name": "ugc-creator-brief",
       "language": "en",
-      "description": "Scene-by-scene scripts for health and recipe videos (hook → recipe → steps → responsible benefit → CTA), ready to shoot or generate with AI, with built-in compliance guardrails.",
+      "description": "Complete brief for UGC creators — goal, key messages, deliverables, technical specs, timeline, usage rights, do's and don'ts and approval criteria.",
       "version": "1.0.0",
-      "category": "video",
+      "category": "ugc",
       "priority": "medium",
       "tags": [
-        "health",
-        "recipe",
-        "nutrition",
-        "script",
-        "flow",
-        "compliance"
+        "ugc",
+        "brief",
+        "creator",
+        "influencer",
+        "usage-rights",
+        "deliverables",
+        "whitelisting"
       ],
       "compatible": [
         "grok",
         "grok-bot",
         "grok-build"
       ],
-      "translation": "saude-receita-hook-flow",
-      "path": "skills/en/health-recipe-hook-flow/SKILL.md",
+      "translation": "briefing-criador-ugc",
+      "path": "skills/en/ugc-creator-brief/SKILL.md",
       "files": [
-        "references/health-compliance.md",
-        "references/health-recipe-hooks.md"
-      ]
-    },
-    {
-      "id": "en/vo-luiza-video-director",
-      "name": "vo-luiza-video-director",
-      "language": "en",
-      "description": "Video direction for the Vó Luiza character — character bible, script, shot list and scene prompts with continuity, for short-form series of recipes, life advice and stories.",
-      "version": "1.0.0",
-      "category": "video",
-      "priority": "medium",
-      "tags": [
-        "character",
-        "vo-luiza",
-        "directing",
-        "series",
-        "video-prompt",
-        "continuity"
-      ],
-      "compatible": [
-        "grok",
-        "grok-bot",
-        "grok-build"
-      ],
-      "translation": "vo-luiza-video-director",
-      "path": "skills/en/vo-luiza-video-director/SKILL.md",
-      "files": [
-        "references/vo-luiza-bible.md"
+        "references/technical-specs.md",
+        "references/usage-rights.md"
       ]
     }
   ]

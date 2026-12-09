@@ -2,6 +2,18 @@
 
 All notable changes to this project are documented here. Format based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/); this project follows [Semantic Versioning](https://semver.org/).
 
+## [2.1.0] — 2026-12-09
+
+### Added
+
+- `ugc-ad-scripts` / `roteiros-ugc` — UGC scripts (testimonial, unboxing, problem-solution, routine, comparison) with talking points, shot list, hook variations and disclosure rules.
+- `ugc-creator-brief` / `briefing-criador-ugc` — creator brief with deliverables, technical specs, timeline, usage rights and approval criteria.
+- `email-whatsapp-sequences` / `sequencias-email-whatsapp` — welcome, launch, abandoned cart, unpaid order, post-purchase and win-back sequences.
+
+### Removed
+
+- Three video-production skills, in both languages, replaced by the UGC and lifecycle skills above.
+
 ## [2.0.0] — 2026-12-09
 
 ### Added
@@ -27,5 +39,5 @@ All notable changes to this project are documented here. Format based on [Keep a
 
 ### Added
 
-- 9 marketing skills in pt-BR: `anti-slop-carrossel`, `copy-master-blaster`, `copy-senior-funil`, `empilhamento-gancho-anuncios`, `roteiro-persuasivo-5`, `viral-content-modeler`, `avatar-authority-scene-engine`, `saude-receita-hook-flow`, `vo-luiza-video-director`.
+- 9 marketing skills in pt-BR.
 - Grok Bot CLI and library, skill validator, catalog, CI, docs.

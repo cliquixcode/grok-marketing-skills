@@ -73,9 +73,9 @@ text = run_skill(skill["name"], user_message, lang="en")
 | `/hooks` | `empilhamento-gancho-anuncios` | `ad-hook-stacking` |
 | `/script` | `roteiro-persuasivo-5` | `persuasive-script-5` |
 | `/viral` | `viral-content-modeler` | `viral-content-modeler` |
-| `/avatar` | `avatar-authority-scene-engine` | `avatar-authority-scene-engine` |
-| `/recipe` | `saude-receita-hook-flow` | `health-recipe-hook-flow` |
-| `/voluiza` | `vo-luiza-video-director` | `vo-luiza-video-director` |
+| `/ugc` | `roteiros-ugc` | `ugc-ad-scripts` |
+| `/brief` | `briefing-criador-ugc` | `ugc-creator-brief` |
+| `/sequence` | `sequencias-email-whatsapp` | `email-whatsapp-sequences` |
 
 Messages without a command go through `route()`. Keep per-user history (`messages`) so users can iterate ("make hook 3 shorter"), and cap the history length to control cost.
 
