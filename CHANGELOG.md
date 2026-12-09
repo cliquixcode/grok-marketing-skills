@@ -29,6 +29,3 @@ All notable changes to this project are documented here. Format based on [Keep a
 
 - 9 marketing skills in pt-BR: `anti-slop-carrossel`, `copy-master-blaster`, `copy-senior-funil`, `empilhamento-gancho-anuncios`, `roteiro-persuasivo-5`, `viral-content-modeler`, `avatar-authority-scene-engine`, `saude-receita-hook-flow`, `vo-luiza-video-director`.
 - Grok Bot CLI and library, skill validator, catalog, CI, docs.
-
-[2.0.0]: https://github.com/cliquixcode/grok-marketing-skills/compare/v1.0.0...v2.0.0
-[1.0.0]: https://github.com/cliquixcode/grok-marketing-skills/releases/tag/v1.0.0
