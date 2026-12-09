@@ -74,7 +74,7 @@ function Install-GrokBuild($Src) {
 
 function Install-GrokBot($Src) {
   $python = Get-Command python3, python, py -ErrorAction SilentlyContinue | Select-Object -First 1
-  if (-not $python) { throw 'Python 3.9+ is required for Grok Bot' }
+  if (-not $python) { throw 'Python 3.10+ is required for Grok Bot' }
   $envFile = Join-Path $Src 'bot\.env'
   if (-not (Test-Path $envFile)) {
     (Get-Content (Join-Path $Src 'bot\.env.example')) -replace '^GROK_SKILLS_LANG=.*', "GROK_SKILLS_LANG=$Lang" | Set-Content $envFile

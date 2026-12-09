@@ -11,7 +11,7 @@ make help        # list targets
 make check       # validation + stale catalog + tests
 ```
 
-Requirements: Python 3.9+, bash, `make` (optional). No third-party packages.
+Requirements: Python 3.10+, bash, `make` (optional). No third-party packages.
 
 ## Adding a skill
 

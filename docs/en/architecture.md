@@ -69,5 +69,5 @@ Bump both languages together and log every change in `CHANGELOG.md`.
 ## Quality pipeline
 
 ```
-edit skill → make catalog → make test → commit → CI (validation, stale catalog, tests on 3.9/3.12, shellcheck, Windows installer)
+edit skill → make catalog → make test → commit → CI (validation, stale catalog, tests on 3.10/3.13, shellcheck, Windows installer)
 ```

@@ -130,7 +130,7 @@ make check     # validation + stale-catalog check + tests
 make catalog   # regenerate catalog.json after editing a skill
 ```
 
-CI runs validation and tests on Python 3.9 and 3.12, shellcheck on the installer and the Windows installer end to end.
+CI runs validation and tests on Python 3.10 and 3.13, shellcheck on the installer and the Windows installer end to end.
 
 ## Contributing
 

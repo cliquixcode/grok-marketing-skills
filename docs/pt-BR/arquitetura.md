@@ -62,5 +62,5 @@ Atualize os dois idiomas juntos e registre tudo no `CHANGELOG.md`.
 ## Pipeline de qualidade
 
 ```
-editar skill → make catalog → make test → commit → CI (validação, catálogo, testes em 3.9/3.12, shellcheck, instalador Windows)
+editar skill → make catalog → make test → commit → CI (validação, catálogo, testes em 3.10/3.13, shellcheck, instalador Windows)
 ```

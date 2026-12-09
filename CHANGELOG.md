@@ -13,7 +13,7 @@ All notable changes to this project are documented here. Format based on [Keep a
 - Grok Bot `--lang` option, `GROK_SKILLS_LANG` setting and language-aware routing.
 - Bilingual parity check (`translation` field, validated both ways).
 - Test suite (`tests/`): library structure, catalog freshness, frontmatter parser, routing in both languages, installer end to end.
-- CI: Python 3.9 and 3.12 matrix, shellcheck, Windows installer job.
+- CI: Python 3.10 and 3.13 matrix, shellcheck, Windows installer job.
 - `Makefile`, `SECURITY.md`, English and Portuguese docs and templates.
 
 ### Changed

@@ -121,7 +121,7 @@ uninstall_grok_build() {
 
 # ---------------------------------------------------------------- grok bot ---
 install_grok_bot() {
-  command -v python3 >/dev/null 2>&1 || die "python3 3.9+ is required for Grok Bot"
+  command -v python3 >/dev/null 2>&1 || die "python3 3.10+ is required for Grok Bot"
   local env_file="$SRC/bot/.env"
   if [ ! -f "$env_file" ]; then
     sed "s/^GROK_SKILLS_LANG=.*/GROK_SKILLS_LANG=$LANG_CODE/" "$SRC/bot/.env.example" > "$env_file"

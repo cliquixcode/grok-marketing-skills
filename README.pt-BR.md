@@ -130,7 +130,7 @@ make check     # validação + catálogo + testes
 make catalog   # regenera o catalog.json depois de editar uma skill
 ```
 
-A CI roda validação e testes em Python 3.9 e 3.12, shellcheck no instalador e o instalador do Windows de ponta a ponta.
+A CI roda validação e testes em Python 3.10 e 3.13, shellcheck no instalador e o instalador do Windows de ponta a ponta.
 
 ## Contribuindo
 
