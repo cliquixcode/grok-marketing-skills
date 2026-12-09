@@ -5,117 +5,138 @@
 <h1 align="center">Grok Marketing Skills</h1>
 
 <p align="center">
-  <b>Direct Response • Carrossel • Hooks • Viral • Funnel</b><br>
-  Skills de marketing em PT-BR para usar no <b>Grok</b> e no <b>Grok Bot</b>.<br>
-  <sub>cliquixcode • Built with Grok</sub>
+  <b>Direct Response • Carousel • Hooks • Viral • Funnel</b><br>
+  Production-grade marketing skills for <b>Grok</b>, <b>Grok Build</b> and <b>Grok Bot</b> — in English and Brazilian Portuguese.
 </p>
 
 <p align="center">
-  <img alt="skills" src="https://img.shields.io/badge/skills-9-1f6feb">
-  <img alt="idioma" src="https://img.shields.io/badge/idioma-pt--BR-0b7285">
-  <img alt="compatível" src="https://img.shields.io/badge/compat%C3%ADvel-Grok%20%7C%20Grok%20Bot-111827">
-  <img alt="licença" src="https://img.shields.io/badge/licen%C3%A7a-MIT-6b7280">
+  <a href="https://github.com/cliquixcode/grok-marketing-skills/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/cliquixcode/grok-marketing-skills/actions/workflows/ci.yml/badge.svg"></a>
+  <img alt="skills" src="https://img.shields.io/badge/skills-9%20%C3%97%202%20languages-1f6feb">
+  <img alt="Grok Build" src="https://img.shields.io/badge/Grok%20Build-ready-111827">
+  <img alt="Grok Bot" src="https://img.shields.io/badge/Grok%20Bot-ready-111827">
+  <a href="LICENSE"><img alt="license" src="https://img.shields.io/badge/license-MIT-6b7280"></a>
+</p>
+
+<p align="center">
+  <b>English</b> · <a href="README.pt-BR.md">Português (Brasil)</a>
 </p>
 
 ---
 
-## O que é
+## Overview
 
-Uma biblioteca de **skills**: instruções profissionais, padronizadas e testáveis que transformam o Grok em um especialista de marketing para cada tipo de entrega: copy de resposta direta, funil, anúncios, roteiros, carrosséis, conteúdo viral e vídeos com personagem.
+A library of **skills** — standardized, testable instruction sets that turn Grok into a specialist for each marketing deliverable: direct response copy, full funnels, video ads, short-form scripts, carousels, viral modeling and character-driven video.
 
-Cada skill define **quando usar, entradas, processo, formato de saída, regras e checklist de qualidade**. Assim o resultado sai consistente, com guarda-corpos contra dados inventados e alegações proibidas.
+Every skill defines **when to use it, inputs, process, output format, rules and a quality checklist**, so results are consistent and guarded against invented data and non-compliant claims.
+
+## Install
+
+### Grok Build
+
+```bash
+# macOS / Linux / WSL — English skills, available in every project
+curl -fsSL https://raw.githubusercontent.com/cliquixcode/grok-marketing-skills/main/install.sh | bash -s -- --lang en
+```
+
+```powershell
+# Windows PowerShell
+& ([scriptblock]::Create((irm https://raw.githubusercontent.com/cliquixcode/grok-marketing-skills/main/install.ps1))) -Lang en
+```
+
+Open `grok` in any project and type `/` — e.g. `/ad-hook-stacking`, `/anti-slop-carousel`.
+Project-only install, updates and uninstall: [`docs/en/grok-build.md`](docs/en/grok-build.md).
+
+### Grok Bot
+
+```bash
+# macOS / Linux / WSL
+curl -fsSL https://raw.githubusercontent.com/cliquixcode/grok-marketing-skills/main/install.sh | bash -s -- --target grok-bot --lang en
+```
+
+```powershell
+# Windows PowerShell
+& ([scriptblock]::Create((irm https://raw.githubusercontent.com/cliquixcode/grok-marketing-skills/main/install.ps1))) -Target grok-bot -Lang en
+```
+
+Add your `XAI_API_KEY` to `~/.grok-marketing-skills/bot/.env`, then:
+
+```bash
+grok-marketing --list
+grok-marketing --skill persuasive-script-5 "Topic: meal-prep boxes. Audience: office workers. 30s."
+grok-marketing --auto "10 hooks for an English course ad"
+```
+
+Library usage (Telegram, WhatsApp, Discord, n8n): [`docs/en/grok-bot.md`](docs/en/grok-bot.md).
+
+### Both at once
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/cliquixcode/grok-marketing-skills/main/install.sh | bash -s -- --target all --lang en
+```
+
+> Use `--lang pt-BR` for the Portuguese edition. Re-running the installer with another language swaps the set cleanly.
+
+### Grok (chat)
+
+Paste a `SKILL.md` into the conversation followed by your briefing — see [`docs/en/grok.md`](docs/en/grok.md).
 
 ## Skills
 
-### Alta prioridade
+| Skill (en) | Skill (pt-BR) | What it does | Priority |
+|---|---|---|---|
+| [`anti-slop-carousel`](skills/en/anti-slop-carousel/SKILL.md) | [`anti-slop-carrossel`](skills/pt-BR/anti-slop-carrossel/SKILL.md) | Strips AI "slop" from carousels and short copy, with a slop score | High |
+| [`copy-master-blaster`](skills/en/copy-master-blaster/SKILL.md) | [`copy-master-blaster`](skills/pt-BR/copy-master-blaster/SKILL.md) | Direct response copy (Caples, Halbert, Makepeace): big idea, headlines, lead, offer | High |
+| [`senior-funnel-copy`](skills/en/senior-funnel-copy/SKILL.md) | [`copy-senior-funil`](skills/pt-BR/copy-senior-funil/SKILL.md) | Full funnel: ad, sales page, checkout, order bump, upsell, thank-you | High |
+| [`ad-hook-stacking`](skills/en/ad-hook-stacking/SKILL.md) | [`empilhamento-gancho-anuncios`](skills/pt-BR/empilhamento-gancho-anuncios/SKILL.md) | Stacked hooks (visual + text + spoken) with a test matrix for hook rate | High |
+| [`persuasive-script-5`](skills/en/persuasive-script-5/SKILL.md) | [`roteiro-persuasivo-5`](skills/pt-BR/roteiro-persuasivo-5/SKILL.md) | 5-step short video script: Hook → Identification → Shift → Proof → CTA | High |
+| [`viral-content-modeler`](skills/en/viral-content-modeler/SKILL.md) | [`viral-content-modeler`](skills/pt-BR/viral-content-modeler/SKILL.md) | Forensic modeling of viral posts: extract the skeleton, rebuild without copying | High |
+| [`avatar-authority-scene-engine`](skills/en/avatar-authority-scene-engine/SKILL.md) | [`avatar-authority-scene-engine`](skills/pt-BR/avatar-authority-scene-engine/SKILL.md) | Authority avatar scenes with a visual bible and consistent prompts | Medium |
+| [`health-recipe-hook-flow`](skills/en/health-recipe-hook-flow/SKILL.md) | [`saude-receita-hook-flow`](skills/pt-BR/saude-receita-hook-flow/SKILL.md) | Scene flows for health and recipe videos, with compliance guardrails | Medium |
+| [`vo-luiza-video-director`](skills/en/vo-luiza-video-director/SKILL.md) | [`vo-luiza-video-director`](skills/pt-BR/vo-luiza-video-director/SKILL.md) | Vó Luiza series direction: character bible, script, scene prompts | Medium |
 
-| Skill | O que faz |
+## Recommended workflows
+
+| Goal | Skill chain (en) |
 |---|---|
-| [`anti-slop-carrossel`](skills/anti-slop-carrossel/SKILL.md) | Remove "texto de IA" de carrosséis e copy PT-BR, com diagnóstico e nota de slop |
-| [`copy-master-blaster`](skills/copy-master-blaster/SKILL.md) | Copy de resposta direta (Caples, Halbert, Makepeace): big idea, headlines, lead, bullets, oferta |
-| [`copy-senior-funil`](skills/copy-senior-funil/SKILL.md) | Funil completo: anúncio, página de vendas, checkout, order bump, upsell, obrigado |
-| [`empilhamento-gancho-anuncios`](skills/empilhamento-gancho-anuncios/SKILL.md) | Ganchos empilhados (visual + texto + fala) com matriz de testes para hook rate |
-| [`roteiro-persuasivo-5`](skills/roteiro-persuasivo-5/SKILL.md) | Roteiro curto em 5 etapas: Gancho → Identificação → Virada → Prova → CTA |
-| [`viral-content-modeler`](skills/viral-content-modeler/SKILL.md) | Modelagem forense de posts virais: extrai o esqueleto e remodela sem copiar |
+| Carousel from scratch | `viral-content-modeler` → `anti-slop-carousel` |
+| Video ad | `copy-master-blaster` → `ad-hook-stacking` |
+| Full funnel | `copy-master-blaster` → `senior-funnel-copy` |
+| Expert video | `persuasive-script-5` → `avatar-authority-scene-engine` |
+| Vó Luiza episode | `health-recipe-hook-flow` → `vo-luiza-video-director` |
 
-### Média prioridade
-
-| Skill | O que faz |
-|---|---|
-| [`avatar-authority-scene-engine`](skills/avatar-authority-scene-engine/SKILL.md) | Cenas de avatar de autoridade com bíblia visual e prompts consistentes |
-| [`saude-receita-hook-flow`](skills/saude-receita-hook-flow/SKILL.md) | Fluxo de cenas para vídeos de saúde e receitas, com compliance |
-| [`vo-luiza-video-director`](skills/vo-luiza-video-director/SKILL.md) | Direção da série da Vó Luiza: bíblia da personagem, roteiro e prompts de cena |
-
-## Início rápido
-
-### No Grok (chat)
-
-1. Abra a `SKILL.md` da skill desejada.
-2. Cole o conteúdo no Grok e, no final, o seu briefing.
-3. Peça para aplicar o checklist de qualidade.
-
-Guia completo: [`docs/uso-no-grok.md`](docs/uso-no-grok.md)
-
-### No Grok Bot (API)
-
-```bash
-git clone https://github.com/cliquixcode/grok-marketing-skills.git
-cd grok-marketing-skills
-cp bot/.env.example bot/.env   # preencha XAI_API_KEY
-
-python bot/grok_bot.py --list
-python bot/grok_bot.py --skill roteiro-persuasivo-5 "Tema: marmita fit. Público: quem trabalha fora. 30s."
-python bot/grok_bot.py --auto "10 ganchos para anúncio de curso de inglês"
-python bot/grok_bot.py --skill copy-master-blaster --interactive
-```
-
-Também funciona como biblioteca dentro do seu bot de Telegram, WhatsApp, Discord ou n8n:
-
-```python
-from grok_bot import run_skill, route
-resposta = run_skill("anti-slop-carrossel", texto_do_usuario)
-```
-
-Guia completo: [`docs/uso-no-grok-bot.md`](docs/uso-no-grok-bot.md)
-
-## Fluxos recomendados
-
-| Objetivo | Sequência de skills |
-|---|---|
-| Carrossel do zero | `viral-content-modeler` → `anti-slop-carrossel` |
-| Anúncio em vídeo | `copy-master-blaster` → `empilhamento-gancho-anuncios` |
-| Funil completo | `copy-master-blaster` → `copy-senior-funil` |
-| Vídeo com especialista | `roteiro-persuasivo-5` → `avatar-authority-scene-engine` |
-| Episódio da Vó Luiza | `saude-receita-hook-flow` → `vo-luiza-video-director` |
-
-## Estrutura
+## Repository layout
 
 ```
 grok-marketing-skills/
-├── skills/<nome>/          SKILL.md + references/ + examples/
-├── bot/                    Grok Bot (CLI + biblioteca)
-├── templates/              modelo para novas skills
-├── scripts/                validação e geração do catálogo
-├── docs/                   guias e arquitetura
-├── catalog.json            índice gerado das skills
-└── assets/banner.jpg
+├── skills/
+│   ├── en/<skill>/              SKILL.md + references/ + examples/
+│   └── pt-BR/<skill>/           SKILL.md + references/ + examples/
+├── bot/                         Grok Bot (CLI + library, stdlib only)
+├── install.sh · install.ps1     one-line installers for Grok Build and Grok Bot
+├── scripts/validate_skills.py   validation + catalog generation
+├── tests/                       unit and end-to-end tests
+├── templates/                   new-skill templates (en, pt-BR)
+├── docs/{en,pt-BR}/             guides and architecture
+└── catalog.json                 generated skill index
 ```
 
-Detalhes do contrato das skills e do versionamento: [`docs/arquitetura.md`](docs/arquitetura.md)
+Skill contract, versioning and the quality pipeline: [`docs/en/architecture.md`](docs/en/architecture.md).
 
-## Qualidade
+## Development
 
 ```bash
-python scripts/validate_skills.py --catalog
+make help      # list targets
+make check     # validation + stale-catalog check + tests
+make catalog   # regenerate catalog.json after editing a skill
 ```
 
-Valida frontmatter, seções obrigatórias e arquivos referenciados, e regenera o `catalog.json`. A mesma checagem roda automaticamente a cada push.
+CI runs validation and tests on Python 3.9 and 3.12, shellcheck on the installer and the Windows installer end to end.
 
-## Contribuindo
+## Contributing
 
-Veja [`CONTRIBUTING.md`](CONTRIBUTING.md) e use [`templates/SKILL_TEMPLATE.md`](templates/SKILL_TEMPLATE.md) como ponto de partida.
+See [`CONTRIBUTING.md`](CONTRIBUTING.md). Security reports: [`SECURITY.md`](SECURITY.md).
 
-## Licença
+## License
 
 [MIT](LICENSE) © cliquixcode
 

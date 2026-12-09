@@ -1,0 +1,48 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  skills:
+    name: Skills & bot (Python ${{ matrix.python }})
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python: ["3.9", "3.12"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - name: Validate skills and catalog
+        run: python scripts/validate_skills.py --check-catalog
+      - name: Run tests
+        run: python -m unittest discover -s tests -v
+
+  shell:
+    name: Installer lint (shellcheck)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: shellcheck install.sh
+        run: shellcheck install.sh
+
+  windows:
+    name: Installer (Windows)
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install into Grok Build (user scope)
+        shell: pwsh
+        run: |
+          ./install.ps1 -Target grok-build -Lang en
+          if (-not (Test-Path "$HOME\.grok\skills\ad-hook-stacking\SKILL.md")) { throw 'skill not installed' }
+          ./install.ps1 -Target grok-build -Uninstall
+          if (Test-Path "$HOME\.grok\skills\ad-hook-stacking") { throw 'skill not removed' }

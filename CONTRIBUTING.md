@@ -1,39 +1,58 @@
-# Contribuindo
+# Contributing
 
-## Criar uma skill nova
+> 🇧🇷 Contribuições em português são bem-vindas. Todo PR deve manter as duas versões (pt-BR e en) da skill em sincronia.
 
-1. Copie o template:
+## Development setup
+
+```bash
+git clone https://github.com/cliquixcode/grok-marketing-skills.git
+cd grok-marketing-skills
+make help        # list targets
+make check       # validation + stale catalog + tests
+```
+
+Requirements: Python 3.9+, bash, `make` (optional). No third-party packages.
+
+## Adding a skill
+
+1. Scaffold both languages from the templates:
    ```bash
-   mkdir -p skills/minha-skill
-   cp templates/SKILL_TEMPLATE.md skills/minha-skill/SKILL.md
+   mkdir -p skills/pt-BR/minha-skill skills/en/my-skill
+   cp templates/SKILL_TEMPLATE.pt-BR.md skills/pt-BR/minha-skill/SKILL.md
+   cp templates/SKILL_TEMPLATE.en.md    skills/en/my-skill/SKILL.md
    ```
-2. Preencha frontmatter e todas as seções obrigatórias (ver `docs/arquitetura.md`).
-3. Coloque material extenso em `references/` e exemplos em `examples/`, citando-os na seção **Referências**.
-4. Valide e regenere o catálogo:
+2. Fill in the frontmatter and every required section (see [`docs/en/architecture.md`](docs/en/architecture.md)).
+3. Point the `translation` fields at each other.
+4. Put long material in `references/` and samples in `examples/`, and cite them under **References / Referências**.
+5. Regenerate the catalog and run the checks:
    ```bash
-   python scripts/validate_skills.py --catalog
+   make catalog && make test
    ```
-5. Teste no Grok (colando a skill) ou no Grok Bot:
+6. Try it for real:
    ```bash
-   python bot/grok_bot.py --skill minha-skill "briefing de teste"
+   ./install.sh --target grok-build --lang en --link     # then /my-skill inside grok
+   python bot/grok_bot.py --lang en --skill my-skill "test briefing"
    ```
-6. Atualize `CHANGELOG.md` e a tabela do `README.md`.
+7. Update `CHANGELOG.md` and the skill tables in both READMEs.
 
-## Alterar uma skill existente
+## Changing a skill
 
-- Suba a `version` no frontmatter conforme a regra de versionamento.
-- Rode a validação com `--catalog` antes do commit.
+- Bump `version` in **both** languages following semver (see the architecture doc).
+- Run `make check` before committing.
 
-## Padrões de escrita
+## Writing standards
 
-- Português do Brasil, instruções no imperativo, frases curtas.
-- Toda skill tem guarda-corpos: não inventar dados, depoimentos, estudos ou credenciais.
-- Exemplos com dados fictícios devem deixar isso claro ou usar placeholders.
+- Instructions in the imperative, short sentences.
+- Every skill has guardrails: never invent data, testimonials, studies or credentials.
+- Examples with made-up data must say so or use placeholders.
+- English skills are written natively for an English-speaking audience, not translated word for word.
 
-## Commits
+## Commits and pull requests
 
-Mensagens no formato `tipo(escopo): descrição`, por exemplo:
+Conventional commits:
 
-- `feat(viral-content-modeler): adiciona ficha para threads no X`
-- `fix(copy-senior-funil): corrige ordem dos blocos da PV curta`
-- `docs: atualiza guia do Grok Bot`
+- `feat(ad-hook-stacking): add hook type for live demos`
+- `fix(copy-senior-funil): correct short sales page block order`
+- `docs: update Grok Build install guide`
+
+PRs must pass CI. Fill in the PR template checklist.
